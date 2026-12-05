@@ -6,6 +6,6 @@ How global-law watches every country's sources: [global-law WATCHING.md](https:/
 
 | Source | What is read | Folders | How often | Last read | State |
 | --- | --- | --- | --- | --- | --- |
-| [Nizhny Novgorod Oblast: Official Internet Portal of Legal Information (region52)](http://publication.pravo.gov.ru/documents/block/region52) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-04 05:42 UTC | watched |
+| [Nizhny Novgorod Oblast: Official Internet Portal of Legal Information (region52)](http://publication.pravo.gov.ru/documents/block/region52) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-05 05:58 UTC | watched |
 
 Sources are read within their robots.txt and terms, with pauses between requests.
