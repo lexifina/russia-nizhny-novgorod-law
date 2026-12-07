@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:22:27Z",
+ "generated": "2026-12-07T06:19:04Z",
  "latest": {
   "pravo-nizhny-novgorod|russia/nizhny-novgorod/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2219,
     "source_in_scope": 2219
    },
-   "check_id": "ru-pravo-nizhny-novgorod-20261206T055311Z",
+   "check_id": "ru-pravo-nizhny-novgorod-20261207T054821Z",
    "commits": null,
    "corpus": "russia/nizhny-novgorod/acts",
    "error": null,
-   "finished": "2026-12-06T05:54:03Z",
+   "finished": "2026-12-07T05:49:12Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region52: 2219 law-type documents listed (every page read); 2219 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2219 law-type documents in block region52; newest published 2026-12-03",
    "source": "pravo-nizhny-novgorod",
-   "started": "2026-12-06T05:53:11Z",
+   "started": "2026-12-07T05:48:21Z",
    "unexplained": 0,
    "update": {
     "parts": []

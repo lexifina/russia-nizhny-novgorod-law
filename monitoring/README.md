@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Nizhny Novgorod Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-06 05:54 UTC, Nizhny Novgorod Oblast: Official Internet Portal of Legal Information (region52): 15 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-07 05:49 UTC, Nizhny Novgorod Oblast: Official Internet Portal of Legal Information (region52): 15 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Nizhny Novgorod Oblast: Official Internet Portal of Legal Information (region52)](http://publication.pravo.gov.ru/documents/block/region52) | `zakony-<year>/` | daily | 2026-12-06 05:54 UTC | no change | watched |
+| [Nizhny Novgorod Oblast: Official Internet Portal of Legal Information (region52)](http://publication.pravo.gov.ru/documents/block/region52) | `zakony-<year>/` | daily | 2026-12-07 05:49 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-07 05:48](checks/2026-12.md#ru-pravo-nizhny-novgorod-20261207t054821z) | pravo-nizhny-novgorod | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 05:53](checks/2026-12.md#ru-pravo-nizhny-novgorod-20261206t055311z) | pravo-nizhny-novgorod | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 05:58](checks/2026-12.md#ru-pravo-nizhny-novgorod-20261205t055855z) | pravo-nizhny-novgorod | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 05:42](checks/2026-12.md#ru-pravo-nizhny-novgorod-20261204t054248z) | pravo-nizhny-novgorod | 15 | 13 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-nizhny-novgorod-law/compare/0f88c3c36ec3...ceba1a548849) |
