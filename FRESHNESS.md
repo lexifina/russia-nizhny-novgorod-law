@@ -7,7 +7,6 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 ### Nizhny Novgorod Oblast: Official Internet Portal of Legal Information (region52) · `russia/nizhny-novgorod/acts`
 
 - The official source last read and every act held here checked against it: **2026-12-10 00:31 UTC**.
-- Acts held here: 2 219; current at the source: 2 219; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.md). For programs: [data/checks/latest.json](data/checks/latest.json).
