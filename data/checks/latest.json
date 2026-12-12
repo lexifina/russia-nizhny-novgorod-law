@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:09:16Z",
+ "generated": "2026-12-12T15:09:01Z",
  "latest": {
   "pravo-nizhny-novgorod|russia/nizhny-novgorod/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-nizhny-novgorod-20261211T150517Z",
+   "check_id": "ru-pravo-nizhny-novgorod-20261212T150505Z",
    "commits": null,
    "corpus": "russia/nizhny-novgorod/acts",
    "error": "RuntimeError: russia-nizhny-novgorod-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:05:18Z",
+   "finished": "2026-12-12T15:05:06Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-nizhny-novgorod",
-   "started": "2026-12-11T15:05:17Z",
+   "started": "2026-12-12T15:05:05Z",
    "unexplained": 0,
    "verify": null
   }
